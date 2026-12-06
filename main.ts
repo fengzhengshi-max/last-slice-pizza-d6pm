@@ -5,9 +5,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The entry: a single line, the slice speaking, setup and punch in one
-// breath, with the box and the fridge light as concrete detail.
+// breath, with the box and the fridge light as concrete detail. The punch
+// lands at the end: even the leftovers ignore the slice.
 const LINE =
-  "Three hours in this box and the fridge light just blinked on again — even the leftovers are pretending I'm not here.";
+  "The fridge light just blinked on again, like it's checking if I've left yet — three hours in this box and even the leftovers ignore me.";
 
 // The gate: 1 to 140 characters, a single line, nothing else.
 const chars = [...LINE].length;
